@@ -155,5 +155,4 @@ cython_debug/
 *-bak
 *sdkconfig.old
 *backups*
-/docs*
 .vscode/
