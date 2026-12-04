@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/richardallen/Documents/Projects/Effects/curly-memory/hardware/curly-memory-face-plate/curly-memory-face-plate.kicad_sch</source>
+    <date>Friday, 25 February 2022 at 22:05:48</date>
+    <tool>Eeschema (6.0.0-0)</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>curly-memory-face-plate.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="H1">
+      <value>Eurorack_screw_hole</value>
+      <footprint>mylibs6:Eurorack_screw_hole</footprint>
+      <libsource lib="myLibs6" part="Eurorack_screw_hole" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d6e1d97c-7f15-40b4-8375-f4c8a790743e</tstamps>
+    </comp>
+    <comp ref="H2">
+      <value>Eurorack_screw_hole</value>
+      <footprint>mylibs6:Eurorack_screw_hole</footprint>
+      <libsource lib="myLibs6" part="Eurorack_screw_hole" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>346281d0-f34b-47c9-b3b4-bdfe5024dc6f</tstamps>
+    </comp>
+    <comp ref="H3">
+      <value>Eurorack_screw_hole</value>
+      <footprint>mylibs6:Eurorack_screw_hole</footprint>
+      <libsource lib="myLibs6" part="Eurorack_screw_hole" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b45cd492-82eb-4b37-b72a-6d172e33f90c</tstamps>
+    </comp>
+    <comp ref="H4">
+      <value>Eurorack_screw_hole</value>
+      <footprint>mylibs6:Eurorack_screw_hole</footprint>
+      <libsource lib="myLibs6" part="Eurorack_screw_hole" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06adad40-ec1d-4211-aecf-54e67b242bf1</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>Thonkiconn_PJ398SM_panel</value>
+      <footprint>mylibs6:Thonkiconn_PJ398SM_panel</footprint>
+      <libsource lib="mylibs" part="Thonkiconn_PJ398SM_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>88c2daac-4488-4d30-9af9-1129bc27cf29</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>Thonkiconn_PJ398SM_panel</value>
+      <footprint>mylibs6:Thonkiconn_PJ398SM_panel</footprint>
+      <libsource lib="mylibs" part="Thonkiconn_PJ398SM_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5846d9b9-295d-4c75-b615-408b9f371958</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>Thonkiconn_PJ398SM_panel</value>
+      <footprint>mylibs6:Thonkiconn_PJ398SM_panel</footprint>
+      <libsource lib="mylibs" part="Thonkiconn_PJ398SM_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9de45417-0757-41ca-921d-9e187a162a27</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>Thonkiconn_PJ398SM_panel</value>
+      <footprint>mylibs6:Thonkiconn_PJ398SM_panel</footprint>
+      <libsource lib="mylibs" part="Thonkiconn_PJ398SM_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2bbb3313-83e1-4786-b8fb-e346b79253a4</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>Thonkiconn_PJ398SM_panel</value>
+      <footprint>mylibs6:Thonkiconn_PJ398SM_panel</footprint>
+      <libsource lib="mylibs" part="Thonkiconn_PJ398SM_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7002d42-b267-4b6e-936a-d1b588a191e7</tstamps>
+    </comp>
+    <comp ref="J6">
+      <value>Thonkiconn_PJ398SM_panel</value>
+      <footprint>mylibs6:Thonkiconn_PJ398SM_panel</footprint>
+      <libsource lib="mylibs" part="Thonkiconn_PJ398SM_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f5d32286-3220-49a2-8a02-e9ccf876c832</tstamps>
+    </comp>
+    <comp ref="J7">
+      <value>Thonkiconn_PJ398SM_panel</value>
+      <footprint>mylibs6:Thonkiconn_PJ398SM_panel</footprint>
+      <libsource lib="mylibs" part="Thonkiconn_PJ398SM_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a4439dc-076b-4d1c-9fac-5e8318b225fc</tstamps>
+    </comp>
+    <comp ref="P1">
+      <value>2.54_pinheader_panel_01x05</value>
+      <footprint>mylibs6:2.54_pinheader_panel_01x05</footprint>
+      <libsource lib="myLibs6" part="2.54_pinheader_panel_01x05" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb90681e-6fc3-408b-868c-aee89c10feca</tstamps>
+    </comp>
+    <comp ref="P2">
+      <value>2.54_pinheader_panel_01x05</value>
+      <footprint>mylibs6:2.54_pinheader_panel_01x05</footprint>
+      <libsource lib="myLibs6" part="2.54_pinheader_panel_01x05" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b57618f-4ec8-4fd2-a3ca-b90260377664</tstamps>
+    </comp>
+    <comp ref="P3">
+      <value>2.54_pinheader_panel_01x05</value>
+      <footprint>mylibs6:2.54_pinheader_panel_01x05</footprint>
+      <libsource lib="myLibs6" part="2.54_pinheader_panel_01x05" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>19e4617c-731f-4add-a19e-5a920ebfadd4</tstamps>
+    </comp>
+    <comp ref="P4">
+      <value>2.54_pinheader_panel_01x05</value>
+      <footprint>mylibs6:2.54_pinheader_panel_01x05</footprint>
+      <libsource lib="myLibs6" part="2.54_pinheader_panel_01x05" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5869804c-c526-4ea4-b1df-9a613b94295c</tstamps>
+    </comp>
+    <comp ref="RV1">
+      <value>PTV09_panel</value>
+      <footprint>mylibs6:PTV09_panel</footprint>
+      <libsource lib="myLibs6" part="PTV09_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3cdf67ab-9df3-484e-bdc9-84da5acf557c</tstamps>
+    </comp>
+    <comp ref="RV2">
+      <value>PTV09_panel</value>
+      <footprint>mylibs6:PTV09_panel</footprint>
+      <libsource lib="myLibs6" part="PTV09_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1601d77f-3c0b-4006-8cb5-8846dbe5dbda</tstamps>
+    </comp>
+    <comp ref="RV3">
+      <value>PTV09_panel</value>
+      <footprint>mylibs6:PTV09_panel</footprint>
+      <libsource lib="myLibs6" part="PTV09_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fcbe2ab4-523d-4194-9dcc-98700cb422e9</tstamps>
+    </comp>
+    <comp ref="RV4">
+      <value>PTV09_panel</value>
+      <footprint>mylibs6:PTV09_panel</footprint>
+      <libsource lib="myLibs6" part="PTV09_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c4235d2c-544a-4401-8475-4221be4323fb</tstamps>
+    </comp>
+    <comp ref="SW1">
+      <value>FSM14J_panel</value>
+      <footprint>mylibs6:FSM14_panel</footprint>
+      <libsource lib="myLibs6" part="FSM14J_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea6841d9-cd61-47f5-ba7b-91995e857663</tstamps>
+    </comp>
+    <comp ref="SW2">
+      <value>FSM14J_panel</value>
+      <footprint>mylibs6:FSM14_panel</footprint>
+      <libsource lib="myLibs6" part="FSM14J_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>549f44f7-5668-40a2-94ee-2e174ec2a365</tstamps>
+    </comp>
+    <comp ref="SW3">
+      <value>FSM14J_panel</value>
+      <footprint>mylibs6:FSM14_panel</footprint>
+      <libsource lib="myLibs6" part="FSM14J_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c00c1255-c411-417e-ae5f-cad296f4f138</tstamps>
+    </comp>
+    <comp ref="SW4">
+      <value>FSM14J_panel</value>
+      <footprint>mylibs6:FSM14_panel</footprint>
+      <libsource lib="myLibs6" part="FSM14J_panel" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="curly-memory-face-plate.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e91a709a-0c96-470d-bb97-348dc9162b8f</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="myLibs6" part="2.54_pinheader_panel_01x05">
+      <fields>
+        <field name="Reference">P</field>
+        <field name="Value">2.54_pinheader_panel_01x05</field>
+        <field name="Footprint">mylibs6:2.54_pinheader_panel_01x05</field>
+      </fields>
+    </libpart>
+    <libpart lib="myLibs6" part="Eurorack_screw_hole">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">Eurorack_screw_hole</field>
+        <field name="Footprint">mylibs6:Eurorack_screw_hole</field>
+      </fields>
+    </libpart>
+    <libpart lib="myLibs6" part="FSM14J_panel">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">FSM14J_panel</field>
+        <field name="Footprint">mylibs6:FSM14_panel</field>
+      </fields>
+    </libpart>
+    <libpart lib="myLibs6" part="PTV09_panel">
+      <fields>
+        <field name="Reference">RV</field>
+        <field name="Value">PTV09_panel</field>
+        <field name="Footprint">mylibs6:PTV09_panal</field>
+      </fields>
+    </libpart>
+    <libpart lib="mylibs" part="Thonkiconn_PJ398SM_panel">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Thonkiconn_PJ398SM_panel</field>
+        <field name="Footprint">mylibs:Thonkiconn_PJ398SM_panel</field>
+      </fields>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="myLibs6">
+      <uri>/Users/richardallen/Documents/KiCad/6.0/symbols/myLibs6.kicad_sym</uri>
+    </library>
+    <library logical="mylibs">
+      <uri>/Users/richardallen/Library/Application Support/kicad5/mylibs.lib</uri>
+    </library>
+  </libraries>
+  <nets/>
+</export>

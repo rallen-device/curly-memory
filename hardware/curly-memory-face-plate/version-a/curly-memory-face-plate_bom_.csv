@@ -1,0 +1,22 @@
+Component,Description,Part,References,Value,Footprint,Quantity Per PCB,Datasheet
+1,,Eurorack_screw_hole,H1 H2 H3 H4,Eurorack_screw_hole,Eurorack_screw_hole,4,
+2,,Thonkiconn_PJ398SM_panel,J1 J2 J3 J4 J5 J6 J7,Thonkiconn_PJ398SM_panel,Thonkiconn_PJ398SM_panel,7,
+3,,2.54_pinheader_panel_01x05,P1 P2 P3 P4,2.54_pinheader_panel_01x05,2.54_pinheader_panel_01x05,4,
+4,,PTV09_panel,RV1 RV2 RV3 RV4,PTV09_panel,PTV09_panel,4,
+5,,FSM14J_panel,SW1 SW2 SW3 SW4,FSM14J_panel,FSM14_panel,4,
+
+
+
+
+
+Component Groups:,5
+Component Count:,23
+Fitted Components:,23
+Number of PCBs:,1
+Total components:,23
+Schematic Version:,
+Schematic Date:,
+PCB Variant:,default
+BoM Date:,"Friday, 25 February 2022 at 22:05:48"
+Schematic Source:,curly-memory-face-plate.kicad_sch
+KiCad Version:,Eeschema (6.0.0-0)

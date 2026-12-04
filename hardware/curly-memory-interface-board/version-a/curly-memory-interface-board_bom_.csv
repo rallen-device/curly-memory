@@ -1,0 +1,24 @@
+Component,Description,Part,References,Value,Footprint,Quantity Per PCB,Datasheet
+1,,WS2812B,D1 D2,WS2812B,LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm,2,https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf
+2,"Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)",AudioJack2_SwitchT,J1 J2 J3 J8 J9 J10 J11,AudioJack2,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical,7,~
+3,"Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)",Conn_01x02,J17,Conn_01x02,PinSocket_1x02_P2.54mm_Vertical,1,~
+4,"Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)",Conn_01x05,J12 J13 J15 J16,Conn_01x05,PinHeader_1x05_P2.54mm_Vertical,4,~
+5,"Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)",Conn_01x05,J4 J5 J6 J7 J14 J18,Conn_01x05,PinSocket_1x05_P2.54mm_Vertical,6,~
+6,,R_POT_TRIM,RV1 RV2 RV3 RV4,PTV09A-4225F-B203,Potentiometer_Bourns_PTV09A-1_Single_Vertical,4,
+7,MEC 5E single pole normally-open tactile switch,SW_MEC_5E,SW1 SW2 SW3 SW4,FSM,SW_Push_1P1T_NO_6x6mm_H9.5mm,4,http://www.apem.com/int/index.php?controller=attachment&id_attachment=1371
+
+
+
+
+
+Component Groups:,7
+Component Count:,28
+Fitted Components:,28
+Number of PCBs:,1
+Total components:,28
+Schematic Version:,
+Schematic Date:,
+PCB Variant:,default
+BoM Date:,"Friday, 25 February 2022 at 22:06:55"
+Schematic Source:,curly-memory-interface-board.kicad_sch
+KiCad Version:,Eeschema (6.0.0-0)
